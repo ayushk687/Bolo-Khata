@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bolo Khata – bolke likho, udhaar yaad rakho</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><h1>Bolo Khata</h1></header>
+  <section class="total" aria-live="polite">
+    <span>Kul baaki</span>
+    <strong id="total">₹0</strong>
+  </section>
+  <button id="mic" aria-label="Bolo – mic dabao"><span>Bolo</span></button>
+  <p id="status">Mic dabao aur bolo</p>
+  <p id="said"></p>
+  <p id="reply" aria-live="polite"></p>
+  <section id="listbox" hidden><h2>Baaki list</h2><ol id="list"></ol></section>
+  <section><h2>Pichli entry</h2><div id="cards"></div></section>
+  <details class="typed" id="typedbox">
+    <summary>Type instead (testing)</summary>
+    <input id="typed" placeholder="Sharma ji do sau chalis udhaar" autocomplete="off">
+    <button id="go">Chalao</button>
+  </details>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
